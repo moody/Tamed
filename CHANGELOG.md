@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.2.2] - 2026-12-05
+
+### Fixed
+
+- Angerclaw Mauler now lists Swipe rank 4 on WoW Forever, alongside Claw rank 7.
+
 ## [2.2.1] - 2026-11-28
 
 ### Fixed
