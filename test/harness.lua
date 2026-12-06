@@ -71,6 +71,7 @@ function Harness:NewContext()
   -- WoW globals read while `src/_init.lua` loads.
   Context:SetGlobal("C_AddOns", { GetAddOnMetadata = function(str) return str end })
   Context:SetGlobal("LibStub", function() return {} end)
+  Context:SetGlobal("UnitClass", function() return "Hunter", "HUNTER" end)
 
   Context:Load("src/_init.lua")
 
