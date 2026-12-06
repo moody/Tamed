@@ -61,6 +61,7 @@ EventManager:Once(E.StoreCreated, function()
   -- dragged; this metatable debounces those writes into a state patch.
   local db = setmetatable({}, {
     __index = function(t, k)
+      if k == "hide" then return not StateManager:IsMinimapIconShown() end
       return StateManager:GetState().minimapIcon[k]
     end,
     __newindex = function(t, k, v)
