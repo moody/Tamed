@@ -16,7 +16,7 @@ EventManager:Once(E.StoreCreated, function()
 
   --- Adds the NPC's abilities to a unit tooltip.
   local function addTamedTooltip(self)
-    if not StateManager:GetState().npc_tooltips then return end
+    if not StateManager:IsNpcTooltipsShown() then return end
 
     -- Get unit.
     local _, unit = self:GetUnit()

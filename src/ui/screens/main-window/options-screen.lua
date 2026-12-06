@@ -96,6 +96,13 @@ function OptionsScreen:Build()
     set = function(value) StateManager:SetNpcTooltipsEnabled(value) end,
   }))
 
+  optionsCard:AttachComponent(ComponentFactory:OptionRow({
+    labelText = L.HUNTERS_ONLY,
+    descriptionText = L.HUNTERS_ONLY_DESCRIPTION,
+    get = function() return StateManager:GetState().huntersOnly end,
+    set = function(value) StateManager:SetHuntersOnly(value) end,
+  }))
+
   -- ------------------------------------------------------
   -- Commands Components
   -- ------------------------------------------------------

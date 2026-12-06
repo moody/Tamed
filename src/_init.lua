@@ -14,6 +14,7 @@ Addon.ICON = "Interface\\ICONS\\Ability_Hunter_BeastTaming"
 Addon.IS_VANILLA = WOW_PROJECT_ID == WOW_PROJECT_CLASSIC
 Addon.IS_TBC = WOW_PROJECT_ID == WOW_PROJECT_BURNING_CRUSADE_CLASSIC
 Addon.IS_FOREVER = WOW_PROJECT_ID == WOW_PROJECT_CAMELOT
+Addon.IS_HUNTER = select(2, UnitClass("player")) == "HUNTER"
 
 --- Highest level a player can reach on the running client.
 Addon.MAX_LEVEL = Addon.IS_TBC and 70 or 60
