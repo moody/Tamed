@@ -5695,6 +5695,18 @@ Addon:MergeTameableNPCs({
       {73.2, 50.8}
     }
   },
+  ["8958"] = {
+    ["abilities"] = {
+      {
+        ["key"] = "claw",
+        ["rank"] = 7
+      },
+      {
+        ["key"] = "swipe",
+        ["rank"] = 4
+      }
+    }
+  },
   ["10357"] = {
     ["name"] = "Ressan the Needler",
     ["family"] = "bat",
